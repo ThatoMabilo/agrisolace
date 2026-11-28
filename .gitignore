@@ -1,0 +1,14 @@
+# secrets
+backend/src/main/resources/application.properties
+
+# backend build output and IDE files
+backend/target/
+.idea/
+*.iml
+
+# frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# macOS
+.DS_Store

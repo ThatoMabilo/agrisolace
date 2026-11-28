@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #0A2E36;
+  --gold: #D4A017;
+  --light-green: #9FE1CB;
+  --background: #F5F5F5;
+  --card: #FFFFFF;
+  --border: #E0E0E0;
+  --divider: #F0F0F0;
+  --text-primary: #1A1A1A;
+  --text-secondary: #6B6B6B;
+  --text-body: #3D3D3A;
+  --inner-card: #F9F9F9;
+  --urgent-bg: #FCEBEB;
+  --urgent-text: #A32D2D;
+  --advisory-bg: #FAEEDA;
+  --advisory-text: #854F0B;
+  --positive-bg: #E1F5EE;
+  --positive-text: #0F6E56;
+  --rain-bg: #E6F1FB;
+  --rain-text: #185FA5;
+  --wind-bg: #EAF3DE;
+  --wind-text: #3B6D11;
+}
+
+body {
+  background: var(--background);
+  font-family: 'Quicksand', sans-serif;
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+

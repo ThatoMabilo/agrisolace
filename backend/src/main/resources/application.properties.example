@@ -1,0 +1,11 @@
+spring.application.name=agrisolace-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/agrisolace_db
+spring.datasource.username=YOUR_USERNAME
+spring.datasource.password=YOUR_PASSWORD
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+visualcrossing.api.key=YOUR_API_KEY
+jwt.secret=YOUR_LONG_RANDOM_SECRET
