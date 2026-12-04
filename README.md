@@ -2,8 +2,8 @@
 
 AgriSolace is a web based decision support system for commercial farmers in South Africa. A farmer registers with the town and province where they farm, and the system turns the weather forecast for that area into plain recommendations such as "Delay spraying" or "Good conditions for planting", instead of leaving the farmer to interpret raw figures and complex charts.
 
-# Student: Thato Mabilo 222148349 
-# Supervisor: Prof Tiko Iyamu
+ Student: Thato Mabilo 222148349 
+ Supervisor: Prof Tiko Iyamu
 
 ## How it works
 
